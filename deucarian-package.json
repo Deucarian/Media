@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.media",
-  "displayName": "Deucarian Media",
+  "displayName": "KernKit Media",
   "samplePolicy": "compiled-example",
   "ownedCapabilities": [
     "media-loading",
