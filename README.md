@@ -1,4 +1,4 @@
-# Deucarian Media
+# KernKit Media
 
 ## Typed definition workflow
 
@@ -56,5 +56,5 @@ Development:
 networking, audio, video, and Unity object-lifetime side effects.
 
 The canonical architecture standard is maintained by the
-[Deucarian Package Registry](https://github.com/Deucarian/Package-Registry/blob/main/ARCHITECTURE.md).
+[KernKits Package Registry](https://github.com/Deucarian/Package-Registry/blob/main/ARCHITECTURE.md).
 
